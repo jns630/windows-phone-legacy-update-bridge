@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Generated local trust material. Do not commit private keys or generated roots.
+wp_update_bridge/*.key
+wp_update_bridge/*.pem
+wp_update_bridge/*.cer
+wp_update_bridge/*.p7b
+wp_update_bridge/*.p7c
+wp_update_bridge/*.csr
+wp_update_bridge/*.srl
+wp_update_bridge/*_ext.cnf
+wp_update_bridge/*_req.cnf
+

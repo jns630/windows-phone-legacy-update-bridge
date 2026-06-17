@@ -1,0 +1,2 @@
+cryptography<3.4; python_version < "3.7"
+cryptography; python_version >= "3.7"
